@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 28px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    padding: 35px;
+    transition: all 0.3s ease;
+}
+
+header h1 {
+    color: #1e293b;
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+header p {
+    color: #475569;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#wordInput {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 60px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#wordInput:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+#searchBtn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0 28px;
+    border-radius: 60px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#searchBtn:hover {
+    background: #2563eb;
+    transform: scale(1.02);
+}
+
+.result-card {
+    background: #f8fafc;
+    border-radius: 24px;
+    padding: 25px;
+    margin-top: 20px;
+    border: 1px solid #e2e8f0;
+    animation: fadeInUp 0.4s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#wordTitle {
+    color: #0f172a;
+    font-size: 2rem;
+    margin-bottom: 8px;
+    border-left: 5px solid #3b82f6;
+    padding-left: 18px;
+}
+
+#phonetic {
+    color: #64748b;
+    margin-bottom: 20px;
+    font-style: italic;
+    padding-left: 23px;
+}
+
+#definition, #example {
+    background: white;
+    padding: 16px 20px;
+    border-radius: 20px;
+    margin: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-left: 4px solid #3b82f6;
+}
+
+#definition strong, #example strong {
+    color: #1e293b;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+#audioPlayer {
+    margin: 20px 0;
+    text-align: center;
+    background: #eef2ff;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.save-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 60px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    width: 100%;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.save-btn:hover {
+    background: #059669;
+    transform: scale(1.01);
+}
+
+.save-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.8rem;
+}
+
+footer a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    .search-box {
+        flex-direction: column;
+    }
+    #searchBtn {
+        padding: 12px;
+    }
+}
